@@ -521,6 +521,7 @@
     porId("formReserva").reset();
     porId("formErro").textContent = "";
     porId("blocoNomesReserva").hidden = true;
+    porId("campoRestricaoReserva").hidden = true;
 
     // Se o presente tiver várias unidades, mostra o campo de quantidade
     // com o máximo de unidades ainda disponíveis.
@@ -619,6 +620,14 @@
       });
     });
 
+    // Mostra o campo de restrição alimentar só quando a pessoa escolhe "Sim".
+    porId("formReserva").querySelectorAll('input[name="restricaoReserva"]').forEach(function (radio) {
+      radio.addEventListener("change", function () {
+        porId("campoRestricaoReserva").hidden = (radio.value !== "sim");
+        if (radio.value === "sim") porId("campoRestricaoReserva").focus();
+      });
+    });
+
     porId("formReserva").addEventListener("submit", async function (evento) {
       evento.preventDefault();
 
@@ -659,6 +668,9 @@
       const vem = escolha === "sim";
       const jaConfirmou = escolha === "ja";
       const nomes = vem ? porId("campoNomesReserva").value.trim() : "";
+      const restricao = vem && porId("formReserva").querySelector('input[name="restricaoReserva"]:checked').value === "sim"
+        ? porId("campoRestricaoReserva").value.trim()
+        : "";
       if (vem && !nomes) {
         erro.textContent = "Escreve o teu nome, ou os nomes de quem vem contigo.";
         porId("campoNomesReserva").focus();
@@ -679,7 +691,7 @@
         let falhaPresenca = false;
         if (vem) {
           try {
-            confirmados = await guardarPresenca(nomes, "");
+            confirmados = await guardarPresenca(nomes, restricao);
           } catch (e) {
             falhaPresenca = true;
             console.warn(e);

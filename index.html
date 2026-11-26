@@ -138,6 +138,18 @@
           </label>
           <textarea class="form__input" id="campoNomesReserva" name="nomes" rows="3" maxlength="600"
                     placeholder="Ex: Ana Silva, João Silva e o Miguel (2 anos)"></textarea>
+
+          <fieldset class="form__radio">
+            <legend class="form__label">Alguma restrição alimentar?</legend>
+            <label class="form__option">
+              <input type="radio" name="restricaoReserva" value="nao" checked> Não
+            </label>
+            <label class="form__option">
+              <input type="radio" name="restricaoReserva" value="sim"> Sim
+            </label>
+          </fieldset>
+          <input class="form__input" id="campoRestricaoReserva" name="restricaoTexto" type="text"
+                 maxlength="200" placeholder="Quais? (ex: alergia a frutos secos, vegetariano...)" hidden>
         </div>
 
         <p class="form__nota">O teu nome não aparece no site — só nós o vemos. Reservaste por engano? Fala connosco pelo WhatsApp.</p>
