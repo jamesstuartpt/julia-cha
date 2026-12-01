@@ -180,13 +180,13 @@
     },
     {
       "id": "capa-banho",
-      "nome": "Capa de Casa de Banho Básica Lisa",
+      "nome": "Capa de Banho com Capuz Petit Silvestre",
       "categoria": "Banho",
-      "descricao": "Cotton Juice, 100x100 cm, 100% algodão. Cor: rosa-claro.",
+      "descricao": "Cotton Juice Baby Home, 75 x 75 cm, cor Natural.",
       "quantidade": 1,
-      "preco": "16,99 €",
-      "link": "https://www.elcorteingles.pt/puericultura/A51966165-capa-de-casa-de-banho-basica-lisa/",
-      "imagem": "imagens/capa-banho.png",
+      "preco": "22,99 €",
+      "link": "https://www.elcorteingles.pt/puericultura/A200928230-capa-de-banho-com-capuz-petit-silvestre/",
+      "imagem": "imagens/capa-banho-petit-silvestre.jpg",
       "emoji": "🛁"
     },
     {
@@ -312,13 +312,13 @@
     },
     {
       "id": "marsupio",
-      "nome": "Porta-Bebés Ergobaby Adapt Soft Flex Mesh - Pearl Grey",
+      "nome": "Ergobaby Pano Portabebé Aura Sustentável - Gris grafito",
       "categoria": "Passeio",
       "descricao": "",
       "quantidade": 1,
-      "preco": "119,92 €",
-      "link": "https://sitiodobebe.com/produto/ergobaby-porta-bebes-adapt-soft-flex-mesh-pearl-grey/",
-      "imagem": "imagens/marsupio-ergobaby.jpeg",
+      "preco": "59,90 €",
+      "link": "https://bonabebe.pt/products/ergobaby-pano-portabebe-aura-sustentavel-gris-grafito",
+      "imagem": "imagens/ergobaby-aura-gris-grafito.webp",
       "emoji": "🤱"
     }
   ]
